@@ -1,0 +1,11 @@
+D:\Learner\AIWithMicroservice\Common\bin\Debug\net8.0\Common.deps.json
+D:\Learner\AIWithMicroservice\Common\bin\Debug\net8.0\Common.dll
+D:\Learner\AIWithMicroservice\Common\bin\Debug\net8.0\Common.pdb
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\Common.dll
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\refint\Common.dll
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\Common.pdb
+D:\Learner\AIWithMicroservice\Common\obj\Debug\net8.0\ref\Common.dll

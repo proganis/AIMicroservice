@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "A17TWCXlklZkMCJ8fBEXladFcZdpWBVNerZHjG6QRDs=",
+  "Source": "OrchestratorAPI",
+  "BasePath": "_content/OrchestratorAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

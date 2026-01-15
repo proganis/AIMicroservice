@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "OrderAPI\\OrderAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ProductAPI\\ProductAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OrchestratorAPI\\OrchestratorAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
